@@ -1,1 +1,1 @@
-Open source frogo-recycler-view &copy 2020 Muhammad Faisal Amir
+Open source frogo-recycler-view - Copyright 2020 Muhammad Faisal Amir
