@@ -1,5 +1,3 @@
-# Extension Resource
-
 ## drawable
 
 ![ScreenShoot Apps](docs/image/res_drawable.png?raw=true)
