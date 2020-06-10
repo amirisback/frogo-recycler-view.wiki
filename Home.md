@@ -9,3 +9,4 @@ FrogoRecyclerView Extends RecyclerView
 - RecyclerView Multi-View-Type (only 2 type, still bug on java - beta version)
 - Elegant call using injector()
 - ViewBinding (Generic Type) *On Development
+- Shimmer Effect
