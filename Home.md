@@ -1,6 +1,5 @@
 ## drawable
-
-![ScreenShoot Apps](docs/image/res_drawable.png?raw=true)
+![ScreenShootApps](https://raw.githubusercontent.com/amirisback/frogo-recycler-view/master/docs/image/res_drawable.png)
 
     frogo_rv_bg_accent_16dp.xml
     frogo_rv_bg_accent_32dp.xml
@@ -99,7 +98,7 @@
 ## values
 ### dimens
 
-![ScreenShoot Apps](docs/image/res_dimen.png?raw=true)
+![ScreenShoot Apps](https://raw.githubusercontent.com/amirisback/frogo-recycler-view/master/docs/image/res_dimen.png)
 
     <!--  Frogo Rv Base Dimen  -->
     <dimen name="frogo_rv_dimen_1dp">1dp</dimen>
@@ -185,7 +184,7 @@
 
 ### colors
 
-![ScreenShoot Apps](docs/image/res_color.png?raw=true)
+![ScreenShoot Apps](https://raw.githubusercontent.com/amirisback/frogo-recycler-view/master/docs/image/res_color.png)
 
     <color name="frogoRvColorPrimary">#6200EE</color>
     <color name="frogoRvColorPrimaryDark">#3700B3</color>
